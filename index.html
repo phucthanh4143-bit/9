@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Prompt Library | Kho lưu trữ prompt mẫu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="library-app">
+        <!-- Header -->
+        <header class="library-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-database"></i>
+                    <h1>Prompt<span>Library</span></h1>
+                </div>
+                <p class="tagline">
+                    <i class="fas fa-copy"></i> Bộ sưu tập prompt AI chất lượng cao
+                </p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="library-main">
+            <!-- Filter Menu -->
+            <div class="filter-section">
+                <div class="filter-label">
+                    <i class="fas fa-filter"></i>
+                    <span>Lọc theo danh mục:</span>
+                </div>
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-layer-group"></i> Tất cả
+                    </button>
+                    <button class="filter-btn" data-filter="programming">
+                        <i class="fas fa-code"></i> Lập trình
+                    </button>
+                    <button class="filter-btn" data-filter="writing">
+                        <i class="fas fa-pen-fancy"></i> Viết văn
+                    </button>
+                    <button class="filter-btn" data-filter="design">
+                        <i class="fas fa-palette"></i> Thiết kế ảnh
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar" id="statsBar">
+                <div class="stat-item">
+                    <i class="fas fa-cubes"></i>
+                    <span>Tổng số prompt: <strong id="totalCount">0</strong></span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-eye"></i>
+                    <span>Đang hiển thị: <strong id="displayCount">0</strong></span>
+                </div>
+            </div>
+
+            <!-- Prompts Grid -->
+            <div class="prompts-grid" id="promptsGrid">
+                <!-- Cards sẽ được render bằng JavaScript -->
+                <div class="loading-placeholder">
+                    <i class="fas fa-spinner fa-pulse"></i>
+                    <p>Đang tải dữ liệu...</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="toast">
+            <i class="fas fa-check-circle"></i>
+            <span>Đã copy vào clipboard!</span>
+        </div>
+
+        <footer class="library-footer">
+            <p>
+                <i class="fas fa-copyright"></i> 2026 Prompt Library | 
+                <i class="fas fa-mouse-pointer"></i> Click vào nút Copy để lưu prompt
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
